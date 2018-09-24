@@ -1,4 +1,4 @@
-clear all
+`clear all
 close all
 movieObjInput = VideoReader('fiveCCC.wmv'); 
 get(movieObjInput)     
@@ -56,3 +56,4 @@ for iw=1:nw
 end
 return
 end
+`
